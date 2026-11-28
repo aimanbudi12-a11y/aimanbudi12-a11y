@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aiman Budi Asih | Portofolio</title>
+<style>
+  :root{--bg:#fafaf7;--fg:#1c1c1a;--muted:#6b6b66;--card:#fff;--line:#e5e4de;--accent:#2f6f5e}
+  @media (prefers-color-scheme:dark){:root{--bg:#161715;--fg:#ecebe6;--muted:#9a9990;--card:#1f201e;--line:#2d2e2b;--accent:#6fc2a8}}
+  *{box-sizing:border-box}
+  body{margin:0;font:16px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif;background:var(--bg);color:var(--fg)}
+  .wrap{max-width:760px;margin:0 auto;padding:0 20px}
+  nav{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--line)}
+  nav .wrap{display:flex;gap:18px;padding:14px 20px;overflow-x:auto}
+  nav a{color:var(--muted);text-decoration:none;font-size:14px;white-space:nowrap}
+  header{padding:64px 0 32px}
+  h1{font-size:clamp(2rem,6vw,2.8rem);line-height:1.15;margin:0 0 8px}
+  .role{color:var(--accent);font-weight:600;margin:0 0 16px}
+  .btns{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}
+  .btn{padding:10px 18px;border-radius:8px;border:1px solid var(--accent);color:var(--accent);text-decoration:none;font-size:14px;font-weight:600}
+  .btn.primary{background:var(--accent);color:var(--bg)}
+  section{padding:32px 0;border-top:1px solid var(--line)}
+  h2{font-size:1.3rem;margin:0 0 16px}
+  .tags{display:flex;flex-wrap:wrap;gap:6px}
+  .tag{font-size:13px;padding:4px 12px;border-radius:99px;background:var(--card);border:1px solid var(--line);color:var(--muted)}
+  .tl{border-left:2px solid var(--line);padding-left:16px;margin-left:4px}
+  .tl div{margin-bottom:16px}
+  .tl b{display:block}
+  .tl span{color:var(--muted);font-size:14px}
+  footer{padding:32px 0 56px;color:var(--muted);font-size:14px;border-top:1px solid var(--line)}
+</style>
+</head>
+<body>
+<nav><div class="wrap">
+  <a href="#tentang">Tentang</a><a href="#skill">Skill</a>
+  <a href="#pendidikan">Pendidikan</a><a href="#kontak">Kontak</a>
+</div></nav>
+<div class="wrap">
+<header>
+  <h1>Halo, saya Aiman Budi Asih.</h1>
+  <p class="role">Mahasiswa S1 Teknik Informatika · Lulusan SMK TKJ</p>
+  <p>Saya berlatar belakang Teknik Komputer dan Jaringan (TKJ) dan sedang menempuh S1 Teknik Informatika. Saya senang belajar teknologi baru dan terbuka untuk peluang magang maupun kolaborasi.</p>
+  <div class="btns"><a class="btn primary" href="#kontak">Hubungi Saya</a></div>
+</header>
+<section id="tentang">
+  <h2>Tentang Saya</h2>
+  <p>Saya lulusan SMK jurusan Teknik Komputer dan Jaringan yang kini melanjutkan kuliah S1 Teknik Informatika. Dari SMK saya mengenal dasar jaringan dan perangkat keras, dan di kuliah saya mendalami pemrograman dan pengembangan perangkat lunak. Tujuan saya adalah menjadi profesional di bidang teknologi informasi.</p>
+</section>
+<section id="skill">
+  <h2>Skill</h2>
+  <div class="tags">
+    <span class="tag">Jaringan Komputer</span>
+    <span class="tag">Perakitan & Troubleshooting PC</span>
+    <span class="tag">Dasar Pemrograman</span>
+    <span class="tag">Git & GitHub</span>
+    <span class="tag">Belajar Cepat</span>
+    <span class="tag">Kerja Tim</span>
+  </div>
+</section>
+<section id="pendidikan">
+  <h2>Pendidikan</h2>
+  <div class="tl">
+    <div><b>S1 Teknik Informatika</b><span>Semester 1 · sedang berjalan</span></div>
+    <div><b>SMK, Teknik Komputer dan Jaringan (TKJ)</b><span>Lulus</span></div>
+  </div>
+</section>
+<section id="kontak">
+  <h2>Kontak</h2>
+  <p>Terbuka untuk magang, pekerjaan, dan kolaborasi.</p>
+  <div class="btns">
+    <a class="btn primary" href="mailto:aimanbudi12@gmail.com">Email</a>
+    <a class="btn" href="tel:+6283806997664">083806997664</a>
+  </div>
+  <p style="margin-top:16px;color:var(--muted);font-size:14px">aimanbudi12@gmail.com</p>
+</section>
+</div>
+<footer><div class="wrap">© 2026 Aiman Budi Asih</div></footer>
+</body>
+</html>
